@@ -1,0 +1,23 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Shaksham
+Roll Number: 2601730221
+Date: Sun Nov 29 07:45:29 UTC 2026
+
+CPU Information:
+Model name:                              AMD Ryzen 5 6600H with Radeon Graphics
+Core(s) per socket:                      6
+
+Memory Information:
+Total: 7.4Gi
+Used: 561Mi
+
+Top 3 Processes by CPU Usage:
+     95 systemd-udevd    0.1
+   1332 head             0.0
+   1331 sort             0.0
+
+========================================
+Report generated successfully.
+========================================
