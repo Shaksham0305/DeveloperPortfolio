@@ -47,3 +47,22 @@ practical assignments and developer tools.
 - [LinkedIn](YOUR_LINKEDIN_URL)
 # DeveloperPortfolio
 Developer portfolio and technical capstone assignment
+## Live Portfolio Website
+
+[Visit My Portfolio](https://shaksham0305.github.io/DeveloperPortfolio/)
+
+## GitHub Profile Screenshot
+
+![GitHub Profile](Screenshots/github_profile.png)
+
+## LinkedIn Profile Screenshot
+
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
+## Resume
+
+[View Technical Resume](Portfolio/resume.pdf)
+
+## Learning Roadmap
+
+[View Learning Roadmap](Portfolio/learning_roadmap.md)
