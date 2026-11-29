@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# DeveloperPortfolio exclusions
+__pycache__/
+*.pyc
+.env
+.DS_Store
